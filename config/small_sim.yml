@@ -8,7 +8,7 @@ backend:
   url: "http://127.0.0.1:8090/ingest/scada"
 
 rockwell:
-  ip: "192.168.100.11"
+  ip: "192.168.100.10"
   slot: 0
   timeout_sec: 5
 

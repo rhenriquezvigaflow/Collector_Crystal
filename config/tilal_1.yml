@@ -1,0 +1,46 @@
+lagoon_id: "tilal_1"
+product_type: "crystal"
+source: rockwell
+poll_seconds: 1
+timezone: "Asia/Dubai"
+
+backend:
+  url: "http://127.0.0.1:8090/ingest/scada"
+  timeout_sec: 10
+  send_events: true
+
+rockwell:
+  ip: "192.168.27.10"
+  timeout_sec: 10
+
+tags:
+  PT203_R: "PT203_R"
+  PT401_R: "PT401_R"
+  PT402_R: "PT402_R"
+  PT404_R: "PT404_R"
+  PT406_R: "PT406_R"
+  FIT002_R: "FIT002_R"
+  WM001_TOT: "WM001_TOT"
+  BACKWASH.DIFF_PRES: "BACKWASH.DIFF_PRES"
+  P200_ST: "P200_ST"
+  P300_ST: "P300_ST"
+  P500_ST: "P500_ST"
+  MP110_ST: "MP110_ST"
+  MP401_ST: "MP401_ST"
+  MP400_ST: "MP400_ST"
+  VE400_ST: "VE400_ST"
+  VE402_ST: "VE402_ST"
+  VE414_ST: "VE414_ST"
+  VE416_ST: "VE416_ST"
+
+event_tags:
+  P200_ST: "Filtration pump status"
+  P300_ST: "Backwash pump status"
+  P500_ST: "Clarified return pump status"
+  MP110_ST: "CL-FLO12 pump status"
+  MP401_ST: "A-C1LO pump status"
+  MP400_ST: "F-H1LO pump status"
+  VE400_ST: "VX-400 valve status"
+  VE402_ST: "VX-402 valve status"
+  VE414_ST: "VX-414 valve status"
+  VE416_ST: "VX-416 valve status"

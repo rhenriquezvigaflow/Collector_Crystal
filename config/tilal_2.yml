@@ -1,0 +1,71 @@
+lagoon_id: "tilal_2"
+product_type: "crystal"
+source: rockwell
+poll_seconds: 1
+timezone: "Asia/Dubai"
+
+backend:
+  url: "http://127.0.0.1:8090/ingest/scada"
+  timeout_sec: 10
+  send_events: true
+
+rockwell:
+  ip: "192.168.25.10"
+  timeout_sec: 10
+
+tags:
+  PT203_R: "PT203_R"
+  PT303_R: "PT303_R"
+  PT400_R: "PT400_R"
+  PT402_R: "PT402_R"
+  PT404_R: "PT404_R"
+  PT406_R: "PT406_R"
+  FIT002_SKID01_R: "FIT002_SKID01_R"
+  WM01_TOT: "WM01_TOT"
+  BACKWASH.DIFF_PRES: "BACKWASH.DIFF_PRES"
+  P200_ST: "P200_ST"
+  P300_ST: "P300_ST"
+  P500_ST: "P500_ST"
+  MP110_ST: "MP110_ST"
+  MP401_ST: "MP401_ST"
+  MP400_ST: "MP400_ST"
+  VE400_ST: "VE400_ST"
+  VE402_ST: "VE402_ST"
+  VE414_ST: "VE414_ST"
+  VE416_ST: "VE416_ST"
+  PT213_R: "PT213_R"
+  PT313_R: "PT313_R"
+  PT420_R: "PT420_R"
+  PT422_R: "PT422_R"
+  PT424_R: "PT424_R"
+  PT426_R: "PT426_R"
+  FIT002_SKID02_R: "FIT002_SKID02_R"
+  BACKWASH_SKID2.DIFF_PRES: "BACKWASH_SKID2.DIFF_PRES"
+  P210_ST: "P210_ST"
+  P310_ST: "P310_ST"
+  MP421_ST: "MP421_ST"
+  MP420_ST: "MP420_ST"
+  VE420_ST: "VE420_ST"
+  VE422_ST: "VE422_ST"
+  VE434_ST: "VE434_ST"
+  VE436_ST: "VE436_ST"
+
+event_tags:
+  P200_ST: "Filtration pump status"
+  P300_ST: "Backwash pump status"
+  P500_ST: "Clarified return pump status"
+  MP110_ST: "CL-FLO12 pump status"
+  MP401_ST: "A-C1LO pump status"
+  MP400_ST: "F-H1LO pump status"
+  VE400_ST: "VX-400 valve status"
+  VE402_ST: "VX-402 valve status"
+  VE414_ST: "VX-414 valve status"
+  VE416_ST: "VX-416 valve status"
+  P210_ST: "Filtration pump No. 2 status"
+  P310_ST: "Backwash pump No. 2 status"
+  MP421_ST: "A-C1LO pump No. 2 status"
+  MP420_ST: "F-H1LO pump No. 2 status"
+  VE420_ST: "VX-420 valve status"
+  VE422_ST: "VX-422 valve status"
+  VE434_ST: "VX-434 valve status"
+  VE436_ST: "VX-436 valve status"
