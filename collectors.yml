@@ -37,3 +37,4 @@ plcs:
   - include: "config/small_sim.yml"
     product_type: "small"
   - include: config/vida_lagoon.yml
+  - include: "config/highlandspark.yml"

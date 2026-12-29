@@ -1,0 +1,59 @@
+lagoon_id: "highlandspark"
+product_type: "crystal"
+source: rockwell
+poll_seconds: 1
+timezone: "America/Asuncion"
+
+backend:
+  send_events: true
+
+rockwell:
+  ip: ""  # Private PLC address omitted. Supply locally before use.
+  slot: 0
+  timeout_sec: 10
+
+tags:
+  PT203_R: "PT203_R"
+  PT301_R: "PT301_R"
+  PT303_R: "PT303_R"
+  FIT200_R: "FIT200_R"
+  WM01_TOT: "TOT_WM001"
+  BACKWASH.DIFF_PRES: "BACKWASH.DIFF_PRES"
+  P200_ST: "P200_ST"
+  P400_ST: "P400_ST"
+  MP110_ST: "MP110_ST"
+  MP310_ST: "MP310_ST"
+  MP300_ST: "MP300_ST"
+  VE300_ST: "VE300_ST"
+  VE301_ST: "VE301_ST"
+  VE302_ST: "VE302_ST"
+  VE303_ST: "VE303_ST"
+  VE304_ST: "VE304_ST"
+  VE203_ST: "VE203_ST"
+  VE204_ST: "VE204_ST"
+  LT001_R: "LT001_R"
+  LT002_R: "LT002_R"
+  P100_ST: "P100_ST"
+  LF_ST: "LF_ST"
+  PT101_R: "PT101_R"
+  PT103_R: "PT103_R"
+  FIT100_R: "FIT100_R"
+  TE100_R: "TE100_R"
+  TH101_R: "TH101_R"
+  P100_FREQ: "P100_FREQ"
+
+event_tags:
+  P200_ST: "P-200"
+  P400_ST: "P-400"
+  MP110_ST: "MP-110"
+  MP310_ST: "MP-310"
+  MP300_ST: "MP-300"
+  VE300_ST: "VX-300"
+  VE301_ST: "VX-301"
+  VE302_ST: "VX-302"
+  VE303_ST: "VX-303"
+  VE304_ST: "VX-304"
+  VE203_ST: "VX-203"
+  VE204_ST: "VX-204"
+  P100_ST: "P-100"
+  LF_ST: "Bottom Cleaning No. 1"
